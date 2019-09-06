@@ -1,11 +1,8 @@
 ---
 title: Testing
-description: todo
 extends: _layouts.documentation
 section: content
 ---
-
-# Testing
 
 Livewire supports 2 styles of testing it's components:
 <ol class="list-inside">
