@@ -26,6 +26,6 @@
 
 <div class="container mx-auto py-8" style="max-width: 760px;">
 <h3>Transcript:</h3>
-<p>{{ $page->long_description }}</p>
+<p>{!! (new TightenCo\Jigsaw\Parsers\ParsedownExtraParser())->parse($page->long_description) !!}</p>
 </div>
 @overwrite
