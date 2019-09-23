@@ -1,5 +1,10 @@
 @extends('_layouts.master')
 
+@php
+$page->siteName = 'Building Livewire Podcast'
+$page->social_image = 'https://laravel-livewire.com/assets/img/podcast_artwork.png'
+@endphp
+
 @section('content')
 <div style="background: #10B3CB; background-image: linear-gradient(to bottom, rgba(245, 246, 252, 0), rgba(0, 0, 0, 0.2));">
     <div class="container mx-auto px-12 py-12 text-xl flex justify-between items-center" style="max-width: 900px">
