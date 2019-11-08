@@ -590,6 +590,10 @@
 <td>prevent</td>
 <td>Equivalent of <code>event.preventDefault()</code></td>
 </tr>
+<tr>
+<td>self</td>
+<td>Only triggers an action if the event was triggered on itself. This prevents outer elements from catching events that were triggered from a child element. (Like often in the case of registering a listener on a modal backdrop)</td>
+</tr>
 </tbody>
 </table>
 </div>
